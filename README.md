@@ -12,8 +12,4 @@ Every figure in this repository is synthetic demonstration data. It is not a rea
 - `media/energy.mp4` — a one-minute walkthrough of the phase-2 rate-fit screen
 - `media/energy_data_analytics_v5_web.mp4` — a twelve-minute narrated overview of the platform: the AWS pipeline, the attribute and segment data, the two dashboards, and the Neo4j graph
 
-An earlier note on this repository described a Northwest extract, `REGIONAL_NW_TOU_EXTRACT.sql`. That script is not in this tree.
-
-Nothing here starts a cloud run on its own. Credentials do not belong in this repository.
-
 The clip and the repository link are at the top of [projects.joeysvault.app](https://projects.joeysvault.app).
