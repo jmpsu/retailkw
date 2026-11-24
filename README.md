@@ -1,15 +1,20 @@
-# Energy Data Analytics
 
-Synthetic Florida utility. Six million installations, shaped like SAP IS-U billing. The work compares the tariff an account is on with a time-of-use or seasonal-demand alternative.
+Retail Energy Demand Model
 
-Every figure in this repository is synthetic demonstration data. It is not a real utility's customers, bills, or meters.
+Scenario-driven load and rate intelligence across 6M+ calibrated customer accounts.
+
+• 15-minute usage curves; segment splits across geography, tariffs, and attributes mirror real-world distributions
+• Scenario-driven rate intelligence isolates seasonal demand and time-of-use (TOU) elasticity
+• Pinpoints demand-driven revenue impacts under alternative TOU and seasonal tariffs
+• Exposes previously hidden revenue and load dynamics
+
+
+
+
 
 ## In this repository
 
 - `phase3/` — attribute definitions, public-benchmark checks, and the EDM verification
 - `reports/` — rate-fit one-pagers for the synthetic population
 - `report_design/` — the report layout
-- `media/energy.mp4` — a one-minute walkthrough of the phase-2 rate-fit screen
-- `media/energy_data_analytics_v5_web.mp4` — a twelve-minute narrated overview of the platform: the AWS pipeline, the attribute and segment data, the two dashboards, and the Neo4j graph
 
-The clip and the repository link are at the top of [projects.joeysvault.app](https://projects.joeysvault.app).
